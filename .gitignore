@@ -1,0 +1,326 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Firebase configuration files (sensitive)
+/android/app/google-services.json
+/ios/Runner/GoogleService-Info.plist
+/lib/firebase_options.dart
+
+# Environment variables and sensitive configs
+.env
+.env.local
+.env.production
+/lib/config/api_keys.dart
+/lib/config/secrets.dart
+
+# Platform-specific build files
+/web/firebase-config.js
+/macos/Runner/GoogleService-Info.plist
+/windows/runner/firebase_options.dart
+
+# Coverage reports
+coverage/
+lcov.info
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+.fvm/
+
+# IDE specific files
+.vscode/settings.json
+.vscode/launch.json
+
+# Additional sensitive configuration files
+/lib/config/cloudinary_config.dart
+/lib/config/mapbox_config.dart
+/lib/config/firebase_config.dart
+/lib/config/app_config.dart
+/lib/config/production_config.dart
+/lib/config/development_config.dart
+
+# API Keys and Secrets
+**/api_keys.dart
+**/secrets.dart
+**/credentials.dart
+**/tokens.dart
+**/*_secret.dart
+**/*_key.dart
+
+# Environment and configuration files
+.env*
+!.env.example
+config.json
+secrets.json
+credentials.json
+firebase-adminsdk-*.json
+
+# Platform-specific Firebase configs
+/android/app/src/debug/google-services.json
+/android/app/src/profile/google-services.json
+/android/app/src/release/google-services.json
+/ios/firebase_app_id_file.json
+/ios/Runner/GoogleService-Info-Debug.plist
+/ios/Runner/GoogleService-Info-Release.plist
+/web/firebase-config-*.js
+
+# Build and distribution files
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.exe
+*.msi
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+/dist/
+/release/
+/artifacts/
+
+# Logs and debugging
+*.log
+logs/
+debug.log
+error.log
+crash.log
+flutter_*.log
+dart_*.log
+
+# Testing and coverage
+test_coverage/
+coverage_badge.svg
+.nyc_output/
+junit.xml
+test-results.xml
+
+# Documentation build files
+/doc/
+/docs/_build/
+/docs/.doctrees/
+site/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*~
+.#*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Node.js (if using for web development)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python (if using for scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Ruby (if using for scripts)
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+
+# Gradle (Android)
+.gradle/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# CMake (for native builds)
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Xcode (iOS)
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace/
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Local development files
+.local/
+.cache/
+.config/
+.flutter-devtools/
+
+# Performance and profiling
+*.trace
+*.profile
+*.timeline
+observatory_tool/
+
+# Localization files (if auto-generated)
+/lib/l10n/
+/lib/generated/
+*.arb.json
+
+# Asset generation
+/assets/fonts/generated/
+/assets/images/generated/
+
+# Web specific
+/web/icons/
+/web/splash/
+/web/manifest.json.bak
+
+# Windows specific
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+
+# macOS specific
+*.app
+*.dmg
+
+# Linux specific
+*.AppImage
+*.deb
+*.rpm
+
+# Development tools
+.flutter-devtools/
+.dart_tool/package_config.json
+.packages
+pubspec.lock.bak
+
+# Temporary development files
+TODO.md
+NOTES.md
+SCRATCH.md
+temp/
+tmp/
+.temp/
+.tmp/
